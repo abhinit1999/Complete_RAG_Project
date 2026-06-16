@@ -1,0 +1,16 @@
+langchain
+langchain_community
+langchain-groq
+langchain-huggingface
+langchain-google-genai
+python-dotenv
+langgraph
+langsmith
+langchain_tavily
+langchain-mcp-adapters
+mcp
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
